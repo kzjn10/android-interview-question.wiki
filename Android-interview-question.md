@@ -1,5 +1,7 @@
 ## Basic
 1. Activity lifecycle
+![Lifecycle](https://developer.android.com/guide/components/images/activity_lifecycle.png)
+[Understand the Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle)
 
 2. Fragment lifecycle
 
