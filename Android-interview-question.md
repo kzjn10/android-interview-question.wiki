@@ -32,5 +32,9 @@
 2. Compare Dagger 2, Hilt & Koin
 
 
+## MVVM
+[Understanding MVVM Architecture in Android](https://medium.com/swlh/understanding-mvvm-architecture-in-android-aa66f7e1a70b)
+
+
 ## Tech Stack
 1. https://lanars.com/blog/best-tech-stack-for-mobile-app-developmen
