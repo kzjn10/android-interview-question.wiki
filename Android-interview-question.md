@@ -6,13 +6,21 @@
 [Understand the Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle)[Incorporate Lifecycle-Aware Components](https://developer.android.com/codelabs/android-lifecycles?index=..%2F..%2Findex#1)
 
 2. Fragment lifecycle
-
-3. 
-
-
+[Lifecylce](https://developer.android.com/guide/fragments/lifecycle)
 
 
 ## Jetpack
+1. LiveData (is an observable data holder class)
+[>>>](https://developer.android.com/topic/libraries/architecture/livedata)
+
+2. LiveData vs MutableLiveData vs MediatorLiveData
+[>>>](https://medium.com/mobile-app-development-publication/understanding-live-data-made-simple-a820fcd7b4d0)
+
+3. Navigation
+
+4. SaveViewModel
+
+5. Hilt
 
 
 ## Jetpack Compose
@@ -25,6 +33,10 @@
 
 
 ## Proguard
+
+
+## Scrum
+[>>>](https://scrumguides.org/scrum-guide.html)
 
 
 ## Libraries
